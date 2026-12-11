@@ -1,0 +1,35 @@
+# SwiftPM & Xcode build outputs
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.xcodeproj/-Xcc/
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Local signing overrides
+Local.xcconfig
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.p8
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+*token*.json
+credentials*.json
+enrollment*.json
+
+# macOS & local tooling
+.DS_Store
+.impeccable/

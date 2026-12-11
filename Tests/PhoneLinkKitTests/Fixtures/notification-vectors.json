@@ -1,0 +1,137 @@
+[
+  {
+    "name": "delete",
+    "entries": [
+      {
+        "key": "correlationVector",
+        "kind": "string",
+        "value": "PL-OFFLINE-1"
+      },
+      {
+        "key": "contentType",
+        "kind": "string",
+        "value": "notifications"
+      },
+      {
+        "key": "operation",
+        "kind": "int32",
+        "value": 2
+      },
+      {
+        "key": "key",
+        "kind": "string",
+        "value": "PL-OFFLINE-N01"
+      }
+    ],
+    "hex": "0a250a11636f7272656c6174696f6e566563746f721210080c6a0c504c2d4f46464c494e452d310a200a0b636f6e74656e74547970651211080c6a0d6e6f74696669636174696f6e730a110a096f7065726174696f6e1204080428020a190a036b65791212080c6a0e504c2d4f46464c494e452d4e3031"
+  },
+  {
+    "name": "sync-request",
+    "entries": [
+      {
+        "key": "correlationVector",
+        "kind": "string",
+        "value": "PL-OFFLINE-1"
+      },
+      {
+        "key": "contentType",
+        "kind": "string",
+        "value": "notifications"
+      },
+      {
+        "key": "operation",
+        "kind": "int32",
+        "value": 3
+      },
+      {
+        "key": "notificationKeysCount",
+        "kind": "int32",
+        "value": 1
+      },
+      {
+        "key": "notificationKeys",
+        "kind": "stringArray",
+        "value": [
+          "PL-OFFLINE-N01"
+        ]
+      },
+      {
+        "key": "postTimes",
+        "kind": "int64Array",
+        "value": [
+          "1000"
+        ]
+      }
+    ],
+    "hex": "0a250a11636f7272656c6174696f6e566563746f721210080c6a0c504c2d4f46464c494e452d310a200a0b636f6e74656e74547970651211080c6a0d6e6f74696669636174696f6e730a110a096f7065726174696f6e1204080428030a1d0a156e6f74696669636174696f6e4b657973436f756e741204080428010a270a106e6f74696669636174696f6e4b6579731213081d82020e504c2d4f46464c494e452d4e30310a140a09706f737454696d657312070817d20102e807"
+  },
+  {
+    "name": "inbound-upsert-delete",
+    "entries": [
+      {
+        "key": "notificationKeys",
+        "kind": "stringArray",
+        "value": [
+          "PL-OFFLINE-N01",
+          "PL-OFFLINE-N02",
+          "PL-OFFLINE-N03"
+        ]
+      },
+      {
+        "key": "operations",
+        "kind": "int32Array",
+        "value": [
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "key": "notifications",
+        "kind": "stringArray",
+        "value": [
+          "{\"title\":\"PL-OFFLINE\",\"text\":\"한\"}",
+          "{\"title\":\"PL-OFFLINE\",\"text\":\"new\"}",
+          ""
+        ]
+      }
+    ],
+    "hex": "0a490a106e6f74696669636174696f6e4b6579731235081d82020e504c2d4f46464c494e452d4e303182020e504c2d4f46464c494e452d4e303282020e504c2d4f46464c494e452d4e30330a160a0a6f7065726174696f6e7312080815c201030103020a620a0d6e6f74696669636174696f6e731251081d8202237b227469746c65223a22504c2d4f46464c494e45222c2274657874223a22ed959c227d8202237b227469746c65223a22504c2d4f46464c494e45222c2274657874223a226e6577227d820200"
+  },
+  {
+    "name": "inline-reply-first-action",
+    "entries": [
+      {
+        "key": "correlationVector",
+        "kind": "string",
+        "value": "PL-OFFLINE-1"
+      },
+      {
+        "key": "contentType",
+        "kind": "string",
+        "value": "notifications"
+      },
+      {
+        "key": "operation",
+        "kind": "int32",
+        "value": 5
+      },
+      {
+        "key": "key",
+        "kind": "string",
+        "value": "PL-OFFLINE-N01"
+      },
+      {
+        "key": "actionIndex",
+        "kind": "int32",
+        "value": 0
+      },
+      {
+        "key": "inlineReplyMessage",
+        "kind": "string",
+        "value": "PL-OFFLINE-REPLY"
+      }
+    ],
+    "hex": "0a250a11636f7272656c6174696f6e566563746f721210080c6a0c504c2d4f46464c494e452d310a200a0b636f6e74656e74547970651211080c6a0d6e6f74696669636174696f6e730a110a096f7065726174696f6e1204080428050a190a036b65791212080c6a0e504c2d4f46464c494e452d4e30310a110a0b616374696f6e496e646578120208040a2a0a12696e6c696e655265706c794d6573736167651214080c6a10504c2d4f46464c494e452d5245504c59"
+  }
+]

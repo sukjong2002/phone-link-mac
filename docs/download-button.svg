@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="44" viewBox="0 0 218 44" fill="none">
+  <defs>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C8DF6"/>
+      <stop offset="100%" stop-color="#2149C9"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="217" height="43" rx="11" fill="url(#btnBg)" stroke="#3B7AE8" stroke-width="1"/>
+  <path d="M29 14.5V25.5M29 25.5L24.5 21M29 25.5L33.5 21M22.5 29.5H35.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="122" y="27" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.1">Download for macOS</text>
+</svg>

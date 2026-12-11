@@ -1,0 +1,3396 @@
+[
+  {
+    "schema": "clipboard/v1/clipboard.proto",
+    "message": "clipboard.v1.ClipboardRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Clipboard.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "clipboard/v1/clipboard.proto",
+    "message": "clipboard.v1.ClipboardResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Clipboard.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a180801120c504c2d4f46464c494e452d311a04000102ff220010011a0c504c2d4f46464c494e452d3120012a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "clipboard/v1/clipboard.proto",
+    "message": "clipboard.v1.ClipboardItem",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Clipboard.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d311a04000102ff2200"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContextMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a110a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContext",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210ad021a0c504c2d4f46464c494e452d3120ad022a0c504c2d4f46464c494e452d31320c504c2d4f46464c494e452d313a0c504c2d4f46464c494e452d31420c504c2d4f46464c494e452d314a0c504c2d4f46464c494e452d31520c504c2d4f46464c494e452d315a04000102ff620c504c2d4f46464c494e452d3168ad0270ad0278ad02"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContextCreateOrUpdate",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a880108ad0210ad021a0c504c2d4f46464c494e452d3120ad022a0c504c2d4f46464c494e452d31320c504c2d4f46464c494e452d313a0c504c2d4f46464c494e452d31420c504c2d4f46464c494e452d314a0c504c2d4f46464c494e452d31520c504c2d4f46464c494e452d315a04000102ff620c504c2d4f46464c494e452d3168ad0270ad0278ad02"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContextDelete",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContextSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a020a00"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContextSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "oneof:operation=delete",
+    "hex": "120308ad02"
+  },
+  {
+    "schema": "continuity/v1/continuity.proto",
+    "message": "continuity.v1.AppContextResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080112020a001a020a00"
+  },
+  {
+    "schema": "device_info/v1/status.proto",
+    "message": "device_info.v1.DeviceStatus",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad021001180120ad0228ad02320c504c2d4f46464c494e452d3138ad0240ad0248ad0250ad0258ad02600168ad0270017801800101880101900101980101"
+  },
+  {
+    "schema": "device_info/v1/status.proto",
+    "message": "device_info.v1.DeviceStatusRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "device_info/v1/status.proto",
+    "message": "device_info.v1.DeviceStatusResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801123f08ad021001180120ad0228ad02320c504c2d4f46464c494e452d3138ad0240ad0248ad0250ad0258ad02600168ad0270017801800101880101900101980101"
+  },
+  {
+    "schema": "device_info/v1/wallpaper.proto",
+    "message": "device_info.v1.WallpaperRequestMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad021001"
+  },
+  {
+    "schema": "device_info/v1/wallpaper.proto",
+    "message": "device_info.v1.WallpaperResponseMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210011a04000102ff"
+  },
+  {
+    "schema": "device_info/v1/wallpaper.proto",
+    "message": "device_info.v1.WallpaperRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0508ad021001"
+  },
+  {
+    "schema": "device_info/v1/wallpaper.proto",
+    "message": "device_info.v1.WallpaperResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0b08ad0210011a04000102ff1001"
+  },
+  {
+    "schema": "file_transfer/v1/get.proto",
+    "message": "file_transfer.v1.FileTransferRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "file_transfer/v1/get.proto",
+    "message": "file_transfer.v1.FileTransferResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "file_transfer/v1/session_info.proto",
+    "message": "file_transfer.v1.DdpsPayloadItem",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d3120ad022a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "file_transfer/v1/session_info.proto",
+    "message": "file_transfer.v1.NanoDelegateInitRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "file_transfer/v1/session_info.proto",
+    "message": "file_transfer.v1.NanoDelegateInitResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110011a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "file_transfer/v1/transfer_info.proto",
+    "message": "file_transfer.v1.FileShareContentMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02220c504c2d4f46464c494e452d312801"
+  },
+  {
+    "schema": "file_transfer/v1/transfer_info.proto",
+    "message": "file_transfer.v1.FileShareMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d3120ad022a2f0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02220c504c2d4f46464c494e452d312801320c504c2d4f46464c494e452d3138ad024001"
+  },
+  {
+    "schema": "fre/v1/proximal_onboarding_message.proto",
+    "message": "fre.v1.ProximalOnboardingMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Fre.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "hotspot/v1/configuration.proto",
+    "message": "hotspot.v1.HotspotConfigurationRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": ""
+  },
+  {
+    "schema": "hotspot/v1/configuration.proto",
+    "message": "hotspot.v1.HotspotConfiguration",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801100118012001"
+  },
+  {
+    "schema": "image/v1/get.proto",
+    "message": "image.v1.ImageSemanticSearchRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "image/v1/get.proto",
+    "message": "image.v1.ImageGetRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a110a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "image/v1/get.proto",
+    "message": "image.v1.ImageSemanticSearchItem",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02150000a03f"
+  },
+  {
+    "schema": "image/v1/get.proto",
+    "message": "image.v1.ImageSemanticSearchResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120808ad02150000a03f"
+  },
+  {
+    "schema": "image/v1/get.proto",
+    "message": "image.v1.ImageGetResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0408011200"
+  },
+  {
+    "schema": "message/v1/message.proto",
+    "message": "message.v1.SendMessageAttachment",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Message.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d312204000102ff"
+  },
+  {
+    "schema": "message/v1/message.proto",
+    "message": "message.v1.SendMessageRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Message.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad0220ad022a300a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d312204000102ff"
+  },
+  {
+    "schema": "message/v1/message.proto",
+    "message": "message.v1.SendMessageResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Message.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "permissions/v1/permissions_message.proto",
+    "message": "permissions.v1.PermissionsRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Platform.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Streaming.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0101"
+  },
+  {
+    "schema": "permissions/v1/permissions_message.proto",
+    "message": "permissions.v1.PermissionsResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Platform.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Streaming.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08011201011a0101220c504c2d4f46464c494e452d312a0101320e0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "permissions/v1/permissions_message.proto",
+    "message": "permissions.v1.BluetoothDiscoverableDetails",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Platform.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Share.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Streaming.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/delete.proto",
+    "message": "phone_files.v1.BatchedDeleteRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "phone_files/v1/delete.proto",
+    "message": "phone_files.v1.BatchedDeleteResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d311001"
+  },
+  {
+    "schema": "phone_files/v1/delete.proto",
+    "message": "phone_files.v1.FilesDeleteRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02180122110a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "phone_files/v1/delete.proto",
+    "message": "phone_files.v1.FilesDeleteResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31180122100a0c504c2d4f46464c494e452d311001"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a250a0c504c2d4f46464c494e452d3110ad0218ad0220ad022a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=files_metadata_sync_request",
+    "hex": "1219080110ad02180120012a0c504c2d4f46464c494e452d313001220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=prefetch_thumbnail_request",
+    "hex": "1a160a00120c504c2d4f46464c494e452d3118ad0220ad02220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.PrefetchThumbnailRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad025001120c504c2d4f46464c494e452d3118ad0220ad02"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.GetFilesMetadataSyncRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110ad02180120012a0c504c2d4f46464c494e452d313001"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.GetThumbnailRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad0218ad0220ad022a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FullFileSyncPayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad02500110ad02180120012a0c504c2d4f46464c494e452d3130ad0238ad0240ad02"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FileSyncCreate",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad025001"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FileSyncUpdate",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad025001"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FileSyncDelete",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad025001"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.IncrementalFileSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a020a00"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.IncrementalFileSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:operation=update",
+    "hex": "12020a00"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.IncrementalFileSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:operation=delete",
+    "hex": "1a020a00"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.IncrementalFileSyncPayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a020a0010ad0218ad02"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120a0a001204000102ff18012a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=files_metadata_sync_response",
+    "hex": "08011a020a002a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=prefetch_thumbnail_response",
+    "hex": "080122020a002a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.GetThumbnailResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad0250011204000102ff1801"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.GetFilesMetadataSyncResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a200a0010ad02180120012a0c504c2d4f46464c494e452d3130ad0238ad0240ad02"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.GetFilesMetadataSyncResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:payload=incremental_sync",
+    "hex": "12080a0010ad0218ad02"
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.PrefetchThumbnailResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0a0a001204000102ff1801"
+  },
+  {
+    "schema": "phone_files/v1/metadata.proto",
+    "message": "phone_files.v1.FileMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad025001"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.StorageInfoPayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210ad02"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.FilesConfigurationPayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110011a010122210a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02200128ad02320c504c2d4f46464c494e452d313801400148015001580160016801"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.FilesThumbnailPrefetchMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad022001"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.FilesSyncUpdateMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110ad02"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.FilesResponsePayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a28080110011a0101220028ad02320c504c2d4f46464c494e452d313801400148015001580160016801"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.FilesResponsePayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:payload=file_sync_update",
+    "hex": "1205080110ad02"
+  },
+  {
+    "schema": "phone_files/v1/response_payload.proto",
+    "message": "phone_files.v1.FilesResponsePayload",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:payload=storage_info",
+    "hex": "1a0608ad0210ad02"
+  },
+  {
+    "schema": "phone_files/v1/streams_response.proto",
+    "message": "phone_files.v1.FilesStreamsMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110011a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/sync.proto",
+    "message": "phone_files.v1.FilesSyncRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a00"
+  },
+  {
+    "schema": "phone_files/v1/sync.proto",
+    "message": "phone_files.v1.FilesConfigurationSyncRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": ""
+  },
+  {
+    "schema": "phone_files/v1/sync.proto",
+    "message": "phone_files.v1.FilesSyncResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.FilesUpdateRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a1f0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.FilesUpdateRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=create_folder_request",
+    "hex": "121f0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.FilesUpdateRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=rename_request",
+    "hex": "1a1f0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.FilesUpdateRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=move_file_request",
+    "hex": "221f0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.FilesUpdateRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=move_folder_request",
+    "hex": "2a1f0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.CreateFileRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.CreateFolderRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.RenameRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.MoveFileRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.MoveFolderRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_files/v1/update.proto",
+    "message": "phone_files.v1.FilesUpdateResponse",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801123b08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31220c504c2d4f46464c494e452d31280130ad023a00420048ad025001"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.ConfigMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210ad0218ad0220ad0228ad0230ad0238ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.LaunchPhoneScreenAppMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.LaunchAppMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad0220ad0228ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.BlackScreenMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppResumableMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AlwaysInExpandedLayoutChangedMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppLaunchResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.SetLockedStateMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801100118012001280130013801"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AccessibilitySettingsMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110011801"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppResumableResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.BindAppRemoteChannelMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.VolumeMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.PCStreamingAllowedMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.SilenceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d311001"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AudioCaptureAllowedMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d311001"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AudioStreamReadyMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.PhoneConfigMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DisconnectingMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DisconnectingResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.ContainerClosedResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.ResolutionMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.SecureContentChangeMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.OrientationChangedMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppReadyMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragStartMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragPcClipItem",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.ClipDataItems",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a02ad02220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragClipDataMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31122e0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a02ad02220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragCompleteMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragCancelMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragRequestOwnershipMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragStartPcMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31122d0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.DragDropPcMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppFocusableStateMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.BringToForegroundMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": ""
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.RequestMoveToVDMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d311001"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.RequestMoveToVDResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d311001"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.RequestDragDropItemMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.ScreenContentAreaMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210ad0218ad0220ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.NavigationModeChangedMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.RequestScreenLayoutMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02120c504c2d4f46464c494e452d3118ad0220ad0228ad0230ad0238ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.ScreenLayoutChangedMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/early_launch_message.proto",
+    "message": "phone_mirroring.v1.LaunchCustomIntentMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/early_launch_message.proto",
+    "message": "phone_mirroring.v1.LaunchNotificationMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/early_launch_message.proto",
+    "message": "phone_mirroring.v1.LaunchNotificationMessageV2",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/early_launch_message.proto",
+    "message": "phone_mirroring.v1.RequestSessionResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31180120ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/early_launch_message.proto",
+    "message": "phone_mirroring.v1.LaunchNotificationResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d3118ad02"
+  },
+  {
+    "schema": "phone_mirroring/v1/early_launch_message.proto",
+    "message": "phone_mirroring.v1.RequestSessionMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/nearby_message.proto",
+    "message": "phone_mirroring.v1.SendPinCodeMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/nearby_message.proto",
+    "message": "phone_mirroring.v1.RequestSettingMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/nearby_message.proto",
+    "message": "phone_mirroring.v1.DeviceLockMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08011001"
+  },
+  {
+    "schema": "phone_mirroring/v1/nearby_message.proto",
+    "message": "phone_mirroring.v1.RequestSettingResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08011001180120012a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/nearby_message.proto",
+    "message": "phone_mirroring.v1.VerificationResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.RequestPermissionMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.CheckPermissionMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.ShowPermissionMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.LaunchSettingsMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.PermissionStatusMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.CheckPermissionResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.ShowPermissionResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/permissions_message.proto",
+    "message": "phone_mirroring.v1.LaunchSettingsResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "phone_mirroring/v1/workflow_launcher_message.proto",
+    "message": "phone_mirroring.v1.WorkflowLaunchMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phone_mirroring/v1/workflow_launcher_message.proto",
+    "message": "phone_mirroring.v1.WorkflowLaunchResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneAppMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a110a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneApp",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02120c504c2d4f46464c494e452d311a00220c504c2d4f46464c494e452d312a0c504c2d4f46464c494e452d3130ad023a04000102ff40ad02"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneAppCreateOrUpdate",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a3b08ad02120c504c2d4f46464c494e452d311a00220c504c2d4f46464c494e452d312a0c504c2d4f46464c494e452d3130ad023a04000102ff40ad02"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneAppDelete",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneAppSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a020a00"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneAppSync",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "oneof:operation=delete",
+    "hex": "120308ad02"
+  },
+  {
+    "schema": "phoneapps/v1/phoneapps.proto",
+    "message": "phoneapps.v1.PhoneAppsResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080112020a001a020a00"
+  },
+  {
+    "schema": "platform_sdk/v1/channel_validation.proto",
+    "message": "platform_sdk.v1.ProtoPlatformChannelValidation",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d321001180120ad0228013001"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a13120c504c2d4f46464c494e452d31220028ad02"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_initialize_ack_message",
+    "hex": "120418012200"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_open_device_connection_request",
+    "hex": "1a100a0c504c2d4f46464c494e452d311200"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_connection_info",
+    "hex": "42100a0c504c2d4f46464c494e452d311200"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_error_info",
+    "hex": "4a100a0c504c2d4f46464c494e452d311200"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_wifi_p2p_info",
+    "hex": "52100a0c504c2d4f46464c494e452d311200"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_identity_challenge",
+    "hex": "5a160a04000102ff120c504c2d4f46464c494e452d311a00"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.ContextSourceMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "oneof:type=cs_identity_response",
+    "hex": "62160a04000102ff120c504c2d4f46464c494e452d311a00"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSIdentityChallenge",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a04000102ff120c504c2d4f46464c494e452d311a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSIdentityResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a04000102ff120c504c2d4f46464c494e452d311a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSInitializeMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "120c504c2d4f46464c494e452d3122660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d3228ad02"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSInitializeAckMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "180122660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSOpenDeviceConnectionRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3112660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSConnectionInfo",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3112660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSErrorInfo",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3112660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/context_source.proto",
+    "message": "platform_sdk.v1.CSWifiP2pInfo",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3112660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/dcg_ack_message.proto",
+    "message": "platform_sdk.v1.ProtoDcgAckMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a1b09000000000000f43f10011a0c504c2d4f46464c494e452d31220010ad02180120ad022a0c504c2d4f46464c494e452d31320c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "platform_sdk/v1/dcg_base_message.proto",
+    "message": "platform_sdk.v1.ProtoDcgBaseMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "09000000000000f43f10011a0c504c2d4f46464c494e452d3122660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/dcg_fragment_message.proto",
+    "message": "platform_sdk.v1.ProtoDcgFragmentMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a1b09000000000000f43f10011a0c504c2d4f46464c494e452d31220010ad0218ad0220ad0228ad0230013a0c504c2d4f46464c494e452d314204000102ff"
+  },
+  {
+    "schema": "platform_sdk/v1/device_resource_manager.proto",
+    "message": "platform_sdk.v1.DeviceResourceManagerMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110011a04000102ff220c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "platform_sdk/v1/device_resource_manager.proto",
+    "message": "platform_sdk.v1.DeviceResourceManagerResponseMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a04000102ff1001"
+  },
+  {
+    "schema": "platform_sdk/v1/manifest.proto",
+    "message": "platform_sdk.v1.ProtoManifest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a5d0a0c504c2d4f46464c494e452d31124d0a0c504c2d4f46464c494e452d3110ad021a1c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a1c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d320a5d0a0c504c2d4f46464c494e452d32124d0a0c504c2d4f46464c494e452d3210ae021a1c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a1c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d3212660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/manifest.proto",
+    "message": "platform_sdk.v1.ProtoManifestEntry",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad021a1c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a1c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/manifest.proto",
+    "message": "platform_sdk.v1.ProtoFile",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a04000102ff"
+  },
+  {
+    "schema": "platform_sdk/v1/manifest.proto",
+    "message": "platform_sdk.v1.ProtoManifestStreamRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "platform_sdk/v1/manifest.proto",
+    "message": "platform_sdk.v1.ProtoTransferComplete",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": ""
+  },
+  {
+    "schema": "platform_sdk/v1/manifest.proto",
+    "message": "platform_sdk.v1.ProtoManifestAck",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080112660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/msaep_message.proto",
+    "message": "platform_sdk.v1.MsaepMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad02120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d312204000102ff28ad0230ad02"
+  },
+  {
+    "schema": "platform_sdk/v1/platform_channel.proto",
+    "message": "platform_sdk.v1.ProtoCreatePlatformChannelRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d3122660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d322a1c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d312a1c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "platform_sdk/v1/platform_channel.proto",
+    "message": "platform_sdk.v1.ProtoPeerPlatformChannelCreationResult",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31180122660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d322801320c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "platform_sdk/v1/platform_message.proto",
+    "message": "platform_sdk.v1.PlatformDisconnectRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d321001"
+  },
+  {
+    "schema": "platform_sdk/v1/pub_sub_payload.proto",
+    "message": "platform_sdk.v1.PubSubPayload",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a04000102ff1204000102ff"
+  },
+  {
+    "schema": "platform_sdk/v1/session_validation.proto",
+    "message": "platform_sdk.v1.ProtoPlatformSessionValidationRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0101"
+  },
+  {
+    "schema": "platform_sdk/v1/session_validation.proto",
+    "message": "platform_sdk.v1.ProtoPlatformSessionValidationResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a010110ad0218ad02"
+  },
+  {
+    "schema": "platform_sdk/v1/trace_context.proto",
+    "message": "platform_sdk.v1.ProtoTraceContext",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "remote_control/v1/control_message.proto",
+    "message": "remote_control.v1.RemoteControlRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteControl.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "remote_control/v1/control_message.proto",
+    "message": "remote_control.v1.RemoteControlResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteControl.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08011001"
+  },
+  {
+    "schema": "remotesnipping/v1/get.proto",
+    "message": "remotesnipping.v1.MediaRequestMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110ad02"
+  },
+  {
+    "schema": "remotesnipping/v1/get.proto",
+    "message": "remotesnipping.v1.MediaResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a010110011801221308ad0212001a002204000102ff2a04000102ff"
+  },
+  {
+    "schema": "remotesnipping/v1/metadata.proto",
+    "message": "remotesnipping.v1.MediaMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0212001a002204000102ff2a04000102ff"
+  },
+  {
+    "schema": "remotesnipping/v1/publish.proto",
+    "message": "remotesnipping.v1.MediaChangeMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.RemoteSnipping.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801121308ad0212001a002204000102ff2a04000102ff"
+  },
+  {
+    "schema": "ring_my_phone/v1/update.proto",
+    "message": "ring_my_phone.v1.RingMyPhoneRequestMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Devices.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "ring_my_phone/v1/update.proto",
+    "message": "ring_my_phone.v1.RingMyPhoneResponseMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Devices.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Devices.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "side_channel/v1/authorization.proto",
+    "message": "side_channel.v1.SideChannelAuthorization",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "side_channel/v1/capability.proto",
+    "message": "side_channel.v1.SideChannelCapabilityRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": ""
+  },
+  {
+    "schema": "side_channel/v1/capability.proto",
+    "message": "side_channel.v1.SideChannelCapabilityResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0101"
+  },
+  {
+    "schema": "side_channel/v1/error.proto",
+    "message": "side_channel.v1.SideChannelError",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801120c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelHotspotRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelInstantHotspotRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelHotspotReservation",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08011a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelHotspotResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801121008011a0c504c2d4f46464c494e452d311801"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelInstantHotspotResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110011801"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelInstantHotspotResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:payload=encrypted_credentials",
+    "hex": "0801100122120a04000102ff1204000102ff1a04000102ff"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelHotspotEncryptedResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110011a120a04000102ff1204000102ff1a04000102ff"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelInstantHotspotEncryptedResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110011a120a04000102ff1204000102ff1a04000102ff"
+  },
+  {
+    "schema": "side_channel/v1/hotspot.proto",
+    "message": "side_channel.v1.SideChannelHotspotEncryptedCredentials",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a04000102ff1204000102ff1a04000102ff"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelClientRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d321200220e0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelClientRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=capability_request",
+    "hex": "0a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d321a00220e0a0c504c2d4f46464c494e452d31"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelClientRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=hotspot_request",
+    "hex": "0a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32220e0a0c504c2d4f46464c494e452d312a020801"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelClientRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:request=instant_hotspot_request",
+    "hex": "0a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32220e0a0c504c2d4f46464c494e452d3132020801"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080112100801120c504c2d4f46464c494e452d311a020801320e0a0c504c2d4f46464c494e452d313a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=capability_response",
+    "hex": "080112100801120c504c2d4f46464c494e452d3122030a0101320e0a0c504c2d4f46464c494e452d313a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=hotspot_response",
+    "hex": "080112100801120c504c2d4f46464c494e452d312a06080112001801320e0a0c504c2d4f46464c494e452d313a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=hotspot_encrypted_response",
+    "hex": "080112100801120c504c2d4f46464c494e452d31320e0a0c504c2d4f46464c494e452d313a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d324206080110011a00"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=instant_hotspot_response",
+    "hex": "080112100801120c504c2d4f46464c494e452d31320e0a0c504c2d4f46464c494e452d313a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d324a06080110011801"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "oneof:response=instant_hotspot_encrypted_response",
+    "hex": "080112100801120c504c2d4f46464c494e452d31320e0a0c504c2d4f46464c494e452d313a660a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d325206080110011a00"
+  },
+  {
+    "schema": "side_channel/v1/main.proto",
+    "message": "side_channel.v1.SideChannelServerMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0a080112001a0032003a00"
+  },
+  {
+    "schema": "side_channel/v1/trace_context.proto",
+    "message": "side_channel.v1.SideChannelTraceContext",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d311a0c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d31120c504c2d4f46464c494e452d31221c0a0c504c2d4f46464c494e452d32120c504c2d4f46464c494e452d32"
+  },
+  {
+    "schema": "side_channel/v1/wake.proto",
+    "message": "side_channel.v1.SideChannelWakeRequest",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": ""
+  },
+  {
+    "schema": "side_channel/v1/wake.proto",
+    "message": "side_channel.v1.SideChannelWakeResponse",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.SideChannel.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Hotspot.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0801"
+  },
+  {
+    "schema": "streaming/v1/streaming_configuration_message.proto",
+    "message": "streaming.v1.StreamingConfigurationMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Streaming.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "08ad0210ad0218ad022001"
+  },
+  {
+    "schema": "sync/v1/metadata.proto",
+    "message": "sync.v1.SyncMetadata",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Platform.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "sync/v1/sync_publish.proto",
+    "message": "sync.v1.SyncMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Continuity.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Platform.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0a110a0c504c2d4f46464c494e452d3110ad02"
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.Point",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0d0000a03f150000a03f"
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.Size",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0d0000a03f150000a03f"
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.Rect",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0d0000a03f150000a03f1d0000a03f250000a03f"
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.DataVariant",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "080110ad0218ad0220ad0228ad0230ad0238ad0240ad024d0000a03f51000000000000f43f58ad0260016a0c504c2d4f46464c494e452d31720c504c2d4f46464c494e452d317a0a0d0000a03f150000a03f82010a0d0000a03f150000a03f8a01140d0000a03f150000a03f1d0000a03f250000a03f9201240a100a0c504c2d4f46464c494e452d3112000a100a0c504c2d4f46464c494e452d3212009801ad02a001ad02aa0104000102ffb20102ad02ba0102ad02c20102ad02ca0102ad02d20102ad02da0102ad02e201040000a03fea0108000000000000f43ff20102ad02fa01010182020c504c2d4f46464c494e452d318a020c504c2d4f46464c494e452d3192020a0d0000a03f150000a03f9a020a0d0000a03f150000a03fa202140d0000a03f150000a03f1d0000a03f250000a03faa02240a100a0c504c2d4f46464c494e452d3112000a100a0c504c2d4f46464c494e452d321200b20202ad02ba0202ad02"
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.ValueSet",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "representative",
+    "hex": "0ade010a0c504c2d4f46464c494e452d3112cd01080110ad0218ad0220ad0228ad0230ad0238ad0240ad024d0000a03f51000000000000f43f58ad0260016a0c504c2d4f46464c494e452d31720c504c2d4f46464c494e452d317a008201008a01009201009801ad02a001ad02aa0104000102ffb20102ad02ba0102ad02c20102ad02ca0102ad02d20102ad02da0102ad02e201040000a03fea0108000000000000f43ff20102ad02fa01010182020c504c2d4f46464c494e452d318a020c504c2d4f46464c494e452d319202009a0200a20200aa0200b20202ad02ba0202ad020ade010a0c504c2d4f46464c494e452d3212cd01080110ae0218ae0220ae0228ae0230ae0238ae0240ae024d0000a03f51000000000000f43f58ae0260016a0c504c2d4f46464c494e452d32720c504c2d4f46464c494e452d327a008201008a01009201009801ae02a001ae02aa0104000102ffb20102ae02ba0102ae02c20102ae02ca0102ae02d20102ae02da0102ae02e201040000a03fea0108000000000000f43ff20102ae02fa01010182020c504c2d4f46464c494e452d328a020c504c2d4f46464c494e452d329202009a0200a20200aa0200b20202ae02ba0202ae02"
+  },
+  {
+    "schema": "platform_sdk/v1/dcg_fragment_message.proto",
+    "message": "platform_sdk.v1.ProtoDcgFragmentMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "truncated-length-delimited",
+    "hex": "0a0378",
+    "expectReject": true
+  },
+  {
+    "schema": "platform_sdk/v1/dcg_fragment_message.proto",
+    "message": "platform_sdk.v1.ProtoDcgFragmentMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "zero-tag",
+    "hex": "00",
+    "expectReject": true
+  },
+  {
+    "schema": "platform_sdk/v1/dcg_fragment_message.proto",
+    "message": "platform_sdk.v1.ProtoDcgFragmentMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "truncated-varint",
+    "hex": "0880",
+    "expectReject": true
+  },
+  {
+    "schema": "platform_sdk/v1/device_resource_manager.proto",
+    "message": "platform_sdk.v1.DeviceResourceManagerMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "truncated-length-delimited",
+    "hex": "0a0378",
+    "expectReject": true
+  },
+  {
+    "schema": "platform_sdk/v1/device_resource_manager.proto",
+    "message": "platform_sdk.v1.DeviceResourceManagerMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "zero-tag",
+    "hex": "00",
+    "expectReject": true
+  },
+  {
+    "schema": "platform_sdk/v1/device_resource_manager.proto",
+    "message": "platform_sdk.v1.DeviceResourceManagerMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      },
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "YourPhone.YPP.PlatformSdk.Protocol.dll"
+      }
+    ],
+    "case": "truncated-varint",
+    "hex": "0880",
+    "expectReject": true
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.ValueSet",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "truncated-length-delimited",
+    "hex": "0a0378",
+    "expectReject": true
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.ValueSet",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "zero-tag",
+    "hex": "00",
+    "expectReject": true
+  },
+  {
+    "schema": "value_set/valueset.proto",
+    "message": "pbvalueset.ValueSet",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.Connectivity.Protocol.dll"
+      }
+    ],
+    "case": "truncated-varint",
+    "hex": "0880",
+    "expectReject": true
+  },
+  {
+    "schema": "clipboard/v1/clipboard.proto",
+    "message": "clipboard.v1.ClipboardResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Clipboard.Protocol.dll"
+      }
+    ],
+    "case": "truncated-length-delimited",
+    "hex": "0a0378",
+    "expectReject": true
+  },
+  {
+    "schema": "clipboard/v1/clipboard.proto",
+    "message": "clipboard.v1.ClipboardResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Clipboard.Protocol.dll"
+      }
+    ],
+    "case": "zero-tag",
+    "hex": "00",
+    "expectReject": true
+  },
+  {
+    "schema": "clipboard/v1/clipboard.proto",
+    "message": "clipboard.v1.ClipboardResponseMessage",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Clipboard.Protocol.dll"
+      }
+    ],
+    "case": "truncated-varint",
+    "hex": "0880",
+    "expectReject": true
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "truncated-length-delimited",
+    "hex": "0a0378",
+    "expectReject": true
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "zero-tag",
+    "hex": "00",
+    "expectReject": true
+  },
+  {
+    "schema": "phone_files/v1/get.proto",
+    "message": "phone_files.v1.FilesGetRequest",
+    "sources": [
+      {
+        "packageName": "MicrosoftWindows.CrossDevice_1.26092.74.0_arm64__cw5n1h2txyewy",
+        "assembly": "CrossDevice.Files.Protocol.dll"
+      }
+    ],
+    "case": "truncated-varint",
+    "hex": "0880",
+    "expectReject": true
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppLaunchResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "truncated-length-delimited",
+    "hex": "0a0378",
+    "expectReject": true
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppLaunchResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "zero-tag",
+    "hex": "00",
+    "expectReject": true
+  },
+  {
+    "schema": "phone_mirroring/v1/app_remoting_message.proto",
+    "message": "phone_mirroring.v1.AppLaunchResultMessage",
+    "sources": [
+      {
+        "packageName": "Microsoft.YourPhone_1.26092.119.0_arm64__8wekyb3d8bbwe",
+        "assembly": "YourPhone.ScreenMirroring.Managed.Protocol.dll"
+      }
+    ],
+    "case": "truncated-varint",
+    "hex": "0880",
+    "expectReject": true
+  }
+]

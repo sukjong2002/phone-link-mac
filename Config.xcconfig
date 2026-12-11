@@ -1,0 +1,7 @@
+PRODUCT_BUNDLE_IDENTIFIER = dev.seokjong.PhoneLinkMac
+
+// Optional local signing overrides (gitignored).
+// Create Local.xcconfig in the repository root to set your own team or bundle ID:
+//   DEVELOPMENT_TEAM = YOUR_TEAM_ID
+//   PRODUCT_BUNDLE_IDENTIFIER = com.example.PhoneLinkMac
+#include? "Local.xcconfig"

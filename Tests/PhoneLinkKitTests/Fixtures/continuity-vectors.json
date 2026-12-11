@@ -1,0 +1,36 @@
+{
+  "queries": [
+    ["/appcontext?since=42", "42"],
+    ["/appcontext", "-1"],
+    ["/appcontext?since=bad", "-1"],
+    ["/appcontext?SINCE=-8", "-8"],
+    ["/appcontext?since=bad&since=100", "100"],
+    ["/appcontext?since=1&since=2", "1"],
+    ["/appcontext?since=%31", "1"],
+    ["/appcontext?since=%2B5", "-1"],
+    ["/appcontext?since=+5", "5"],
+    ["/appcontext?since=9223372036854775808", "-1"]
+  ],
+  "responses": [
+    {
+      "wrapper": "AppContextResponse",
+      "type": "YourPhone.CrossDevice.Continuity.Protocol.V1.AppContextResponseMessage",
+      "contentType": "continuityAppContext",
+      "selector": "/appcontext?since=7",
+      "sequenceNumber": "9007199254740993",
+      "status": 1,
+      "operations": ["create-or-update", "delete"],
+      "hex": "0801122c0a090a056f7468657210090a1f0a14636f6e74696e75697479417070436f6e746578741081808080808080101a060a040a0208071a0412020808"
+    },
+    {
+      "wrapper": "PhoneAppsResponse",
+      "type": "YourPhone.CrossDevice.PhoneApps.Protocol.V1.PhoneAppsResponseMessage",
+      "contentType": "phoneApps",
+      "selector": "/phoneapps?since=7",
+      "sequenceNumber": "81",
+      "status": 1,
+      "operations": ["create-or-update", "delete"],
+      "hex": "0801121a0a090a056f7468657210090a0d0a0970686f6e654170707310511a060a040a0208071a0412020808"
+    }
+  ]
+}
